@@ -1,0 +1,28 @@
+N,Animal,Clase,Grupo,Volador,Nadador,Caminante,Trepador,Corredor,Buceador
+1,Pato,Pato,Ave,X,X,X,,,
+2,Águila,Aguila,Ave,X,,X,,,
+3,Pingüino,Pinguino,Ave,,X,X,,,X
+4,Tortuga terrestre,TortugaTerrestre,Reptil,,,X,,,
+5,Delfín,Delfin,Mamífero,,X,,,,X
+6,Ganso,Ganso,Ave,X,X,X,,,
+7,Cisne,Cisne,Ave,X,X,X,,,
+8,Foca,Foca,Mamífero,,X,X,,,X
+9,Elefante,Elefante,Mamífero,,X,X,,,
+10,Murciélago,Murcielago,Mamífero,X,,,X,,
+11,Avestruz,Avestruz,Ave,,,X,,X,
+12,Tiburón,Tiburon,Pez,,X,,,,X
+13,Cocodrilo,Cocodrilo,Reptil,,X,X,,,
+14,Hipopótamo,Hipopotamo,Mamífero,,X,X,,,
+15,Flamenco,Flamenco,Ave,X,,X,,,
+16,Perro,Perro,Mamífero,,X,X,,X,
+17,Orca,Orca,Mamífero,,X,,,,X
+18,Pelícano,Pelicano,Ave,X,X,X,,,
+19,Búho (libre),Buho,Ave,X,,X,,,
+20,Lobo (libre),Lobo,Mamífero,,X,X,,X,
+21,Iguana (libre),Iguana,Reptil,,X,X,X,,
+22,Mono,Mono,Mamífero,,,X,X,,
+23,Jaguar,Jaguar,Mamífero,,X,X,X,X,
+24,Guepardo,Guepardo,Mamífero,,,X,,X,
+25,Koala,Koala,Mamífero,,,X,X,,
+26,Nutria,Nutria,Mamífero,,X,X,,,X
+27,Pulpo,Pulpo,Invertebrado,,X,,,,X
